@@ -2,7 +2,6 @@ package TestRunners;
 
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import TestData.ReadFromDatabase;
 import utils.Base;
